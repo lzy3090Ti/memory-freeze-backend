@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 模型权重（需自行从 Apple 官方下载，见 README）
+pipeline/models/
+*.pt
+*.onnx
+
+# 运行时数据
+pipeline/data/
+
+# 第三方依赖源码（需自行 git clone，见 README）
+vendor/
+
+# 控制台运行时
+memory-console/downloads/
+memory-console/tmp/
+
+# 系统文件
+.DS_Store
